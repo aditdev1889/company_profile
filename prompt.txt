@@ -1,0 +1,26 @@
+buatkan issue.md di github dengan keterangan:
+
+buatkan saya website company profile dengan tema warna yang menarik.
+website company profile ini dipergunakan untuk menampilkan company percetakan.
+
+buatkan section : 
+1. header 
+2. hero section
+3. about section
+4. product section
+5. contact section
+
+buatkan website ini menggunakan bahasa indonesia dan inggris. 
+
+lalu buatkan website company profile ini adaptrif mobile,desktop dan tablet.
+
+buat website dengan bahasa pemprograman laravel paling terbaru, html, css, dan javascript.
+
+berikan saya contoh gambar / ilustrasi yang sesuai dengan tema percetakan.
+
+buat slicing HTML , CSS dan Javascript
+
+jadikan referensi pada PT. Prima Kreasi Framedia,
+
+cari di instagram dan di google tentang company ini, 
+lalu buat company profile yang sesuai.
